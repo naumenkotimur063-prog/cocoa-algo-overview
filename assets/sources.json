@@ -1,0 +1,10 @@
+{
+  "portfolio": "reports/continuation_2026-11-09/two_accounts_daily.csv",
+  "candidates": [
+    "reports/lab_v2_2026-11-18/metrics.csv",
+    "reports/lab_v3_2026-11-18/metrics.csv"
+  ],
+  "robustness": "reports/lab_forward_2026-11-18/candidate_robustness.csv",
+  "coverage": "reports/status_2026-11-18/observation_days.csv",
+  "note": "Hero path is decorative. All PNG charts use the referenced numeric data."
+}

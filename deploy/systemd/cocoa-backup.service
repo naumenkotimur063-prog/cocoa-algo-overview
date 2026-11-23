@@ -1,0 +1,11 @@
+[Unit]
+Description=Private backup of cocoa observations and source (without .env)
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/opt/cocoa-algo
+ExecStart=/opt/cocoa-algo/.venv/bin/python scripts/backup_observations.py --destination /var/backups/cocoa-algo
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true

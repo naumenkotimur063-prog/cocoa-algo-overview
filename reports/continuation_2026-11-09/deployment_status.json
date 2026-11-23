@@ -1,0 +1,43 @@
+{
+  "last_poll_at": "2026-11-09T14:22:20.104630+00:00",
+  "errors": [],
+  "polls": 11067,
+  "symbols": {
+    "COCOA": "CCX6@RTSX",
+    "COFFEE": "KCX6@RTSX",
+    "ORANGE": "OJF7@RTSX"
+  },
+  "open_positions": [
+    {
+      "key": "cc_early",
+      "symbol": "CCX6@RTSX"
+    },
+    {
+      "key": "cc_phase60",
+      "symbol": "CCX6@RTSX"
+    },
+    {
+      "key": "oj_orb",
+      "symbol": "OJF7@RTSX"
+    },
+    {
+      "key": "oj_border",
+      "symbol": "OJF7@RTSX"
+    },
+    {
+      "key": "oj_sprint",
+      "symbol": "OJF7@RTSX"
+    }
+  ],
+  "news_scope": "N0_USDA_scheduled_only_v1",
+  "news_scope_started_at": "2026-11-09T14:22:17.105454+00:00",
+  "news_known_at": "2026-11-09T14:22:19.433620+00:00",
+  "news_events": 14,
+  "metadata_known_at": "2026-11-09T14:16:35.555541+00:00",
+  "hashes": {
+    "src/research_contracts.py": "8e3ad747b616995f1544525c3b12880961f366488839b87a5714d7114b295afd",
+    "src/research_news.py": "0781efb8f75b9a2487cfb99ecc73fa1bccfa3bb787636bc5d5ef9001f2d03c4c",
+    "src/research_forward.py": "db69f65abdb4357edbda7565414cd348b6149711c92e0fbe9432c5402b5af14d",
+    "scripts/research_forward_variants.py": "a0b602a603b93334dc923136572c3ada5472899b5e9212f9f0ab938599f973cf"
+  }
+}

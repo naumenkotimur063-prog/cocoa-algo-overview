@@ -1,0 +1,25 @@
+[Unit]
+Description=Paper research lab V2 (shared feed, no broker credentials)
+After=cocoa-research-variants.service
+Wants=cocoa-research-variants.service
+
+[Service]
+Type=simple
+User=cocoa
+WorkingDirectory=/opt/cocoa-lab-v2
+ExecStart=/opt/cocoa-algo/.venv/bin/python scripts/research_lab_observer.py
+Restart=on-failure
+RestartSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/cocoa-lab-v2/data
+MemoryHigh=180M
+MemoryMax=256M
+CPUQuota=20%
+Nice=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+# Credentials and local runtime
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ssh/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.publish/
+*.log
+*.lock
+# Live state and private account exports must not enter Git.
+data/research_variants/
+data/*state*.json
+data/*journal*.csv
+reports/**/raw/
+reports/**/observations/
+reports/**/forward_observed/
+*.tgz
+*.zip

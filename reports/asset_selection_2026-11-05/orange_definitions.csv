@@ -1,0 +1,94 @@
+key,name,family,origin,description,primary
+quiet,Тишина до открытия ICE,passive,existing_orange_research,"off=1%, wait=60, hold=600; clock=Orange 08:00-14:00 NY",True
+quiet_off0.8,Тишина до открытия ICE отступ 0.8%,passive_modifier,existing_parameter_family,"off=0.8, wait60, depth2",False
+quiet_off1.5,Тишина до открытия ICE отступ 1.5%,passive_modifier,existing_parameter_family,"off=1.5, wait60, depth2",False
+quiet_long,Тишина до открытия ICE long,passive_modifier,existing_asymmetry_family,one side only,False
+quiet_short,Тишина до открытия ICE short,passive_modifier,existing_asymmetry_family,one side only,False
+quiet_original,"Тишина, исходное долгое удержание",passive,existing_orange_research,"off=1%, wait=60, hold=360; clock=Orange 08:00-14:00 NY",True
+quiet_capped_hold,"Тишина, hold с ограничением ICE",passive,existing_orange_research,"off=1%, wait=60, hold=360; clock=Orange 08:00-14:00 NY",True
+sunset,Закат после ICE,passive,existing_family_new_orange_replay,"off=1%, wait=60, hold=600; clock=Orange 08:00-14:00 NY",True
+sunset_off0.8,Закат после ICE отступ 0.8%,passive_modifier,existing_parameter_family,"off=0.8, wait60, depth2",False
+sunset_off1.5,Закат после ICE отступ 1.5%,passive_modifier,existing_parameter_family,"off=1.5, wait60, depth2",False
+sunset_long,Закат после ICE long,passive_modifier,existing_asymmetry_family,one side only,False
+sunset_short,Закат после ICE short,passive_modifier,existing_asymmetry_family,one side only,False
+ice_open_fade,Откат во время ICE,passive,existing_orange_research,"off=1%, wait=60, hold=600; clock=Orange 08:00-14:00 NY",True
+weekend,Тишина полный выходной,passive,existing_orange_research,"off=1%, wait=60, hold=600; clock=Orange 08:00-14:00 NY",True
+quiet_operating,Тишина: утро будней и полный выходной,passive,existing_orange_research,"off=1%, wait=60, hold=600; clock=Orange 08:00-14:00 NY",True
+dawn_main,Рассвет основной,dawn,existing_family_transferred_to_orange,"z=m660, cut=660, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_early,Рассвет рано,dawn,existing_family_transferred_to_orange,"z=m630, cut=630, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_ice,Рассвет до ICE,dawn,existing_family_transferred_to_orange,"z=m660, cut=660, exit=ice, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_early_ice,Рассвет рано до ICE,dawn,existing_family_transferred_to_orange,"z=m630, cut=630, exit=ice, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_evening,Рассвет с вечера,dawn,existing_family_transferred_to_orange,"z=eve, cut=660, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_hybrid,Рассвет гибрид,dawn,existing_family_transferred_to_orange,"z=hybrid, cut=660, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_late,Рассвет новый сигнал 11:45,dawn,existing_family_transferred_to_orange,"z=m705, cut=705, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_delayed,"Рассвет сигнал 11:00, вход 11:45",dawn,existing_family_transferred_to_orange,"z=m660, cut=705, exit=close, threshold=.75, causal60/20; evening excludes roll dates",True
+dawn_14,Рассвет выход 14:00,dawn,existing_family_transferred_to_orange,"z=m660, cut=660, exit=14, threshold=.75, causal60/20; evening excludes roll dates",True
+orb_None_5_ice_open_True,"ORB None, 5 мин, ice_open, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_5_ice_open_False,"ORB None, 5 мин, ice_open, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_5_close_True,"ORB None, 5 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_5_close_False,"ORB None, 5 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_15_ice_open_True,"ORB None, 15 мин, ice_open, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_15_ice_open_False,"ORB None, 15 мин, ice_open, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_15_close_True,"ORB None, 15 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_15_close_False,"ORB None, 15 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_30_ice_open_True,"ORB None, 30 мин, ice_open, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_30_ice_open_False,"ORB None, 30 мин, ice_open, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_30_close_True,"ORB None, 30 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_30_close_False,"ORB None, 30 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_60_ice_open_True,"ORB None, 60 мин, ice_open, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_60_ice_open_False,"ORB None, 60 мин, ice_open, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_60_close_True,"ORB None, 60 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_None_60_close_False,"ORB None, 60 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_5_close_True,"ORB ice, 5 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_5_close_False,"ORB ice, 5 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_15_close_True,"ORB ice, 15 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_15_close_False,"ORB ice, 15 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_30_close_True,"ORB ice, 30 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_30_close_False,"ORB ice, 30 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_60_close_True,"ORB ice, 60 мин, close, stop=True",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+orb_ice_60_close_False,"ORB ice, 60 мин, close, stop=False",orb,existing_grid_transferred_to_orange,original research ORB OHLC model; no intrabar order proof,False
+mom_-30_1394_0.0,"Momentum (-30, 0) → (1394, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1394_0.3,"Momentum (-30, 0) → (1394, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1394_0.6,"Momentum (-30, 0) → (1394, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1200_0.0,"Momentum (-30, 0) → (1200, 1229), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1200_0.3,"Momentum (-30, 0) → (1200, 1229), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1200_0.6,"Momentum (-30, 0) → (1200, 1229), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1364_0.0,"Momentum (-30, 0) → (1364, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1364_0.3,"Momentum (-30, 0) → (1364, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-30_1364_0.6,"Momentum (-30, 0) → (1364, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1394_0.0,"Momentum (-60, 0) → (1394, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1394_0.3,"Momentum (-60, 0) → (1394, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1394_0.6,"Momentum (-60, 0) → (1394, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1200_0.0,"Momentum (-60, 0) → (1200, 1229), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1200_0.3,"Momentum (-60, 0) → (1200, 1229), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1200_0.6,"Momentum (-60, 0) → (1200, 1229), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1364_0.0,"Momentum (-60, 0) → (1364, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1364_0.3,"Momentum (-60, 0) → (1364, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_-60_1364_0.6,"Momentum (-60, 0) → (1364, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1394_0.0,"Momentum (705, 735) → (1394, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1394_0.3,"Momentum (705, 735) → (1394, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1394_0.6,"Momentum (705, 735) → (1394, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1200_0.0,"Momentum (705, 735) → (1200, 1229), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1200_0.3,"Momentum (705, 735) → (1200, 1229), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1200_0.6,"Momentum (705, 735) → (1200, 1229), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1364_0.0,"Momentum (705, 735) → (1364, 1424), 0.0%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1364_0.3,"Momentum (705, 735) → (1364, 1424), 0.3%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+mom_705_1364_0.6,"Momentum (705, 735) → (1364, 1424), 0.6%",momentum,existing_grid_transferred_to_orange,"original momentum grid, market costs",False
+gap_0.3_fade,Гэп fade 0.3%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+gap_0.3_trend,Гэп trend 0.3%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+gap_0.6_fade,Гэп fade 0.6%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+gap_0.6_trend,Гэп trend 0.6%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+gap_1.0_fade,Гэп fade 1.0%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+gap_1.0_trend,Гэп trend 1.0%,gap,existing_grid_transferred_to_orange,original morning gap rule to11:00,False
+eod_1394_0.3_fade,Вечерний fade 1394 0.3%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1394_0.3_trend,Вечерний trend 1394 0.3%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1394_0.6_fade,Вечерний fade 1394 0.6%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1394_0.6_trend,Вечерний trend 1394 0.6%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1394_1.0_fade,Вечерний fade 1394 1.0%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1394_1.0_trend,Вечерний trend 1394 1.0%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_0.3_fade,Вечерний fade 1364 0.3%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_0.3_trend,Вечерний trend 1364 0.3%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_0.6_fade,Вечерний fade 1364 0.6%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_0.6_trend,Вечерний trend 1364 0.6%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_1.0_fade,Вечерний fade 1364 1.0%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False
+eod_1364_1.0_trend,Вечерний trend 1364 1.0%,eod,existing_grid_transferred_to_orange,original EOD rule with Orange ICE close,False

@@ -1,0 +1,14 @@
+day,time_msk,known_at,title,source,scope
+2026-01-12,2026-01-12T20:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-02-10,2026-02-10T20:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-03-10,2026-03-10T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-04-09,2026-04-09T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-05-12,2026-05-12T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-06-11,2026-06-11T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-07-10,2026-07-10T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-08-12,2026-08-12T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-09-11,2026-09-11T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-10-09,2026-10-09T19:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-11-10,2026-11-10T20:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-12-10,2026-12-10T20:00:00+03:00,2026-11-09T14:16:06.030384+00:00,USDA Crop Production,https://www.nass.usda.gov/publications/reports-by-release-day,retrospective tags before known_at; not historic PIT
+2026-08-27,,2026-11-09T14:16:06.030384+00:00,USDA Citrus Fruits,https://www.nass.usda.gov/publications/reports-by-release-day,date only; no intraday blackout claimed

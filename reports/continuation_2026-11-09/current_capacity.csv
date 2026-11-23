@@ -1,0 +1,4 @@
+asset,symbol,known_at,last_trade_date,buy_margin_rub,sell_margin_rub,either_side_margin_rub,point_value_current,max_qty_margin_only,qty_with_40pct_reserve,exchange_margin_rub
+COCOA,CCX6,2026-11-09T14:11:05.730212+00:00,2026-11-23,1074.735,1202.53,1202.53,10.0,4,2,753.04
+COFFEE,KCX6,2026-11-09T14:11:05.730212+00:00,2026-11-19,369.788135,454.702447,454.702447,821.39,10,6,273.17
+ORANGE,OJF7,2026-11-09T14:11:05.730212+00:00,2027-01-04,3391.995625,3391.995625,3391.995625,8213.86,1,0,2369.87

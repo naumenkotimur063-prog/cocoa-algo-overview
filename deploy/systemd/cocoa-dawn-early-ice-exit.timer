@@ -1,0 +1,16 @@
+[Unit]
+Description=РАССВЕТ РАНО ДО ICE: выход на закрытии ICE
+
+[Timer]
+OnCalendar=*-*-* 20:30:10
+OnCalendar=*-*-* 21:30:10
+# Догон пропущенного запуска после перезагрузки сервера.
+Persistent=true
+# По умолчанию systemd размазывает запуск на минуту. Для входа в 11:00
+# это недопустимо: сигнал привязан к конкретной минуте.
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=cocoa-dawn-early-ice-exit.service
+
+[Install]
+WantedBy=timers.target

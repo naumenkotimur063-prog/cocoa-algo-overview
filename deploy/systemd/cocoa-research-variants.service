@@ -1,0 +1,24 @@
+[Unit]
+Description=Read-only named strategy variants paper observer
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cocoa
+WorkingDirectory=/opt/cocoa-research-variants
+EnvironmentFile=/opt/cocoa-algo/.env
+ExecStart=/opt/cocoa-algo/.venv/bin/python scripts/research_forward_variants.py
+Restart=on-failure
+RestartSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/cocoa-research-variants/data/research_variants/forward
+MemoryMax=400M
+CPUQuota=25%
+
+[Install]
+WantedBy=multi-user.target

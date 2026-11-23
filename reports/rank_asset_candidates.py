@@ -1,0 +1,5 @@
+import pandas as pd
+from pathlib import Path
+O=Path('reports/asset_selection_2026-11-05');a=pd.read_csv(O/'trades/quiet_off1.5.csv').groupby('date').net.sum();b=pd.read_csv(O/'trades/ORANGE_orb_strict_30_False.csv').groupby('date').net.sum();idx=pd.date_range('2025-06-10','2026-09-20');a.index=pd.to_datetime(a.index);b.index=pd.to_datetime(b.index);print('orange_pair_daily_correlation',a.reindex(idx,fill_value=0).corr(b.reindex(idx,fill_value=0)))
+p=pd.read_csv(O/'coffee_cocoa_candidates.csv');p['rank_annual']=p.groupby('Актив')['Годовой темп, % номинала'].rank(ascending=False,method='min');p['rank_sharpe']=p.groupby('Актив')['Шарп'].rank(ascending=False,method='min');p['balanced_rank']=(p.rank_annual+p.rank_sharpe)/2;p.to_csv(O/'coffee_cocoa_candidates.csv',index=False,encoding='utf-8-sig');print(p[['Стратегия','Актив','balanced_rank']].to_json(orient='records',force_ascii=True))
+n=pd.read_csv(O/'orange_search_null_tests.csv');print(n[n.key.isin(['quiet_off1.5','orb_strict_30_False'])].to_string(index=False))

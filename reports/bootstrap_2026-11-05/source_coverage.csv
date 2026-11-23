@@ -1,0 +1,4 @@
+asset,from_date,to_date,calendar_days,observed_days,basis_days,anchor
+COCOA,2024-09-24,2026-09-17,724,592,173,488.85
+COFFEE,2025-05-20,2026-09-17,486,427,0,3.253
+ORANGE,2025-06-10,2026-09-20,468,415,0,1.5230000000000001

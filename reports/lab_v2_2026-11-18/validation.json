@@ -1,0 +1,10 @@
+{
+  "registry_hash": "50869548346c67436ff5ab6f7a6559e6efadfa85a14e1f9db055074e0195f5f8",
+  "unit_tests_passed": 19,
+  "new_models": 15,
+  "synthetic_price_paths": 72,
+  "synthetic_model_runs": 360,
+  "paired_comparisons": 70,
+  "reconciliation": "all metrics match trade records; formulas and causal entry times verified",
+  "deployment": "research only; live observer unchanged"
+}

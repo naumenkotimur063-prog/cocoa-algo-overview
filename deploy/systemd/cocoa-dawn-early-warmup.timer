@@ -1,0 +1,12 @@
+[Unit]
+Description=РАССВЕТ РАНО: прогрев кэша
+
+[Timer]
+OnCalendar=*-*-* 10:20:00
+Persistent=false
+AccuracySec=10s
+RandomizedDelaySec=0
+Unit=cocoa-dawn-early-warmup.service
+
+[Install]
+WantedBy=timers.target

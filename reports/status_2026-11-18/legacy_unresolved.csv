@@ -1,0 +1,4 @@
+file,name,asset,day,entry,side,status
+dawn_journal.csv,РАССВЕТ,COFFEE,2026-11-11,2.738,-1,в позиции
+dawn_eve_journal.csv,РАССВЕТ С ВЕЧЕРА,COFFEE,2026-11-11,2.738,-1,в позиции
+dawn_hybrid_journal.csv,РАССВЕТ ГИБРИД,COFFEE,2026-11-11,2.738,-1,в позиции

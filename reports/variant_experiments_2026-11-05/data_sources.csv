@@ -1,0 +1,8 @@
+asset,source,from_date,to_date,bars,contracts
+COFFEE,archive_front,2025-05-20,2026-09-17,214944,8
+COFFEE,recent_causal,2026-09-21,2026-11-04,246912,8
+COCOA,archive_front,2024-09-24,2026-09-17,418114,11
+COCOA,recent_causal,2026-09-21,2026-11-04,454513,11
+COCOA,history_causal,2024-09-25,2026-09-08,402593,11
+ORANGE,archive_front,2025-06-10,2026-09-20,96238,9
+ORANGE,recent_causal,2026-09-21,2026-11-04,109426,10

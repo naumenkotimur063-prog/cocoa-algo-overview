@@ -1,0 +1,8 @@
+id,title,url,use
+D01,ICE Coffee C Futures,https://www.ice.com/products/15/Coffee-C-Futures,"Открытие04:15NY, закрытие13:30"
+D02,"ICE regular trading hours, September2026",https://status.ice.com/publicdocs/futures_us/ICE_Futures_US_Regular_Trading_Hours.pdf,Часы трёх товаров и особенности последних дней
+D03,ICE FCOJ-A Futures,https://www.ice.com/products/30,"Сок08:00–14:00NY, собственная спецификация"
+D04,"ICE temporary hours, March2026",https://www.ice.com/publicdocs/futures_us/exchange_notices/ICE_Futures_US_DST_Start20260211.pdf,Переходные недели требуют уведомлений
+D05,MOEX CCX6,https://www.moex.com/ru/derivatives/futures-on-commodity/ccx6,КотировкаRUB/кг
+D06,MOEX KCX6,https://www.moex.com/ru/derivatives/futures-on-commodity/kcx6,КотировкаUSD/фунт
+D07,MOEX OJF7,https://www.moex.com/ru/derivatives/futures-on-commodity/ojf7,КотировкаUSD/фунт; собственный размер контракта

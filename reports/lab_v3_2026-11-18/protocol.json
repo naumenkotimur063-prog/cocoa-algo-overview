@@ -1,0 +1,87 @@
+{
+  "frozen_at": "2026-11-18T11:30:52.633623+00:00",
+  "hash": "3b8b0bdccf807300302534d8861f163b0be3d4e1cfff1686332d279086c44d0d",
+  "parameters": {
+    "parent": "v2_median",
+    "short_exit_minute": 780,
+    "max_efficiency": 0.1,
+    "min_relative_volume": 1.0,
+    "volume_window": 60,
+    "min_volume_history": 20
+  },
+  "models": [
+    {
+      "key": "coffee_short120",
+      "name": "Двухчасовой возврат",
+      "asset": "COFFEE",
+      "family": "short120"
+    },
+    {
+      "key": "coffee_loweff",
+      "name": "Шумовой якорь",
+      "asset": "COFFEE",
+      "family": "loweff"
+    },
+    {
+      "key": "coffee_liquid",
+      "name": "Объёмный якорь",
+      "asset": "COFFEE",
+      "family": "liquid"
+    },
+    {
+      "key": "cocoa_short120",
+      "name": "Двухчасовой возврат",
+      "asset": "COCOA",
+      "family": "short120"
+    },
+    {
+      "key": "cocoa_loweff",
+      "name": "Шумовой якорь",
+      "asset": "COCOA",
+      "family": "loweff"
+    },
+    {
+      "key": "cocoa_liquid",
+      "name": "Объёмный якорь",
+      "asset": "COCOA",
+      "family": "liquid"
+    },
+    {
+      "key": "orange_short120",
+      "name": "Двухчасовой возврат",
+      "asset": "ORANGE",
+      "family": "short120"
+    },
+    {
+      "key": "orange_loweff",
+      "name": "Шумовой якорь",
+      "asset": "ORANGE",
+      "family": "loweff"
+    },
+    {
+      "key": "orange_liquid",
+      "name": "Объёмный якорь",
+      "asset": "ORANGE",
+      "family": "liquid"
+    }
+  ],
+  "seed": 18112026,
+  "bootstrap_paths": 2000,
+  "blocks": [
+    5,
+    20
+  ],
+  "splits": [
+    "all",
+    "pre2026",
+    "2026H1",
+    "2026H2",
+    "recent_2026-09-21_to_2026-11-17"
+  ],
+  "warning": "All historical periods have been inspected/reused in previous research. None is untouched OOS. No live deployment.",
+  "benchmarks": {
+    "COFFEE": "cf_hybrid",
+    "COCOA": "cc_early",
+    "ORANGE": "oj_orb"
+  }
+}

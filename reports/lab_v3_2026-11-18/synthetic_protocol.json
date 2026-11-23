@@ -1,0 +1,29 @@
+{
+  "seed": 18112027,
+  "paths_per_regime_asset": 6,
+  "days": 90,
+  "warmup_days": 30,
+  "regimes": {
+    "block5": [
+      5,
+      1.0,
+      false
+    ],
+    "iid_days": [
+      1,
+      1.0,
+      false
+    ],
+    "high_vol": [
+      5,
+      1.8,
+      false
+    ],
+    "random_sign": [
+      5,
+      1.0,
+      true
+    ]
+  },
+  "warning": "Scenario stress, not calibrated probabilities. Intraday shapes and volumes resampled jointly. Overnight gaps omitted, prices rebased continuously, weekdays only, fixed ticks, copied historical day shapes. Prior observed sample has been reused. Low path count is exploratory."
+}

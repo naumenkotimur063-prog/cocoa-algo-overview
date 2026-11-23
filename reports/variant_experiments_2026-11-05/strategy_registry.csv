@@ -1,0 +1,26 @@
+key,name,asset,hypothesis,parent,kind,signal,entry,relative_entry,exit,vwap,hold,stop,rvol,book,news,quotes
+cf_hybrid,Рассвет гибрид,COFFEE,baseline,,dawn,hybrid,660,,close,False,600,False,False,False,False,False
+cf_evening,Рассвет с вечера,COFFEE,baseline,,dawn,evening,660,,close,False,600,False,False,False,False,False
+cc_early,Рассвет рано до ICE,COCOA,baseline,,dawn,morning,630,,ice,False,600,False,False,False,False,False
+cc_regular,Рассвет до ICE,COCOA,baseline,,dawn,morning,660,,ice,False,600,False,False,False,False,False
+oj_quiet,Тишина 1.5%,ORANGE,baseline,,quiet,morning,660,,close,False,600,False,False,False,False,False
+oj_orb,ORB ICE 30,ORANGE,baseline,,orb,morning,660,,close,False,600,False,False,False,False,False
+cf_night,Призма ночи,COFFEE,H1,cf_hybrid,dawn,night,660,,close,False,600,False,False,False,False,False
+cf_morning,Утренний луч,COFFEE,H1,cf_hybrid,dawn,morning,660,,close,False,600,False,False,False,False,False
+cf_vwap,Вечерний маяк,COFFEE,E1,cf_evening,dawn,evening,660,,close,True,600,False,False,False,False,False
+cc_phase60,Восход за час,COCOA,C1,cc_early,dawn,morning,630,-60.0,ice,False,600,False,False,False,False,False
+cc_phase30,Восход за полчаса,COCOA,C1,cc_early,dawn,morning,630,-30.0,ice,False,600,False,False,False,False,False
+cc_harbor,Тихая гавань,COCOA,C2,cc_regular,dawn,morning,660,,open60,False,600,False,False,False,False,False
+oj_hourglass,Песочные часы,ORANGE,T2,oj_quiet,quiet,morning,660,,close,False,60,False,False,False,False,False
+oj_sieve,Сито ликвидности,ORANGE,T1,oj_quiet,quiet,morning,660,,close,False,600,False,False,True,False,False
+oj_pulse,Пульс пробоя,ORANGE,O1,oj_orb,orb,morning,660,,close,False,600,False,True,False,False,False
+oj_border,Защитный рубеж,ORANGE,O2,oj_orb,orb,morning,660,,close,False,600,True,False,False,False,False
+oj_sprint,Часовой спринт,ORANGE,O2,oj_orb,orb,morning,660,,close,False,60,False,False,False,False,False
+oj_news_quiet,Штиль новостей,ORANGE,N0,oj_quiet,quiet,morning,660,,close,False,600,False,False,False,True,False
+oj_news_orb,Новостной фарватер,ORANGE,N0,oj_orb,orb,morning,660,,close,False,600,False,False,False,True,False
+cf_hybrid_mid,Рассвет гибрид — Чистая цена,COFFEE,Q0,cf_hybrid,dawn,hybrid,660,,close,False,600,False,False,False,False,True
+cf_evening_mid,Рассвет с вечера — Чистая цена,COFFEE,Q0,cf_evening,dawn,evening,660,,close,False,600,False,False,False,False,True
+cc_early_mid,Рассвет рано до ICE — Чистая цена,COCOA,Q0,cc_early,dawn,morning,630,,ice,False,600,False,False,False,False,True
+cc_regular_mid,Рассвет до ICE — Чистая цена,COCOA,Q0,cc_regular,dawn,morning,660,,ice,False,600,False,False,False,False,True
+oj_quiet_mid,Тишина 1.5% — Чистая цена,ORANGE,Q0,oj_quiet,quiet,morning,660,,close,False,600,False,False,False,False,True
+oj_orb_mid,ORB ICE 30 — Чистая цена,ORANGE,Q0,oj_orb,orb,morning,660,,close,False,600,False,False,False,False,True

@@ -1,0 +1,21 @@
+file,name,asset,from_day,through_day,rows,closed_records,unresolved,flagged_rows,modes,stored_pnl_rub,stored_pnl_pct_sum
+dawn_journal.csv,РАССВЕТ,COCOA,2026-11-05,2026-11-11,7,1,0,0,legacy_dawn,-77.57,
+dawn_journal.csv,РАССВЕТ,COFFEE,2026-11-05,2026-11-11,7,1,1,0,legacy_dawn,-41.96,
+dawn_eve_journal.csv,РАССВЕТ С ВЕЧЕРА,COCOA,2026-11-05,2026-11-11,7,1,0,0,legacy_dawn,6.43,
+dawn_eve_journal.csv,РАССВЕТ С ВЕЧЕРА,COFFEE,2026-11-05,2026-11-11,7,0,1,0,legacy_dawn,,
+dawn_early_journal.csv,РАССВЕТ РАНО,COCOA,2026-11-05,2026-11-11,7,2,0,0,legacy_dawn,-64.13,
+dawn_iceexit_journal.csv,РАССВЕТ ДО ICE,COCOA,2026-11-05,2026-11-11,7,1,0,0,legacy_dawn,-84.57,
+dawn_early_ice_journal.csv,РАССВЕТ РАНО ДО ICE,COCOA,2026-11-05,2026-11-11,7,2,0,0,legacy_dawn,-79.13,
+dawn_converge_journal.csv,РАССВЕТ ДО СХОЖДЕНИЯ,COCOA,2026-11-05,2026-11-11,7,1,0,0,legacy_dawn,21.43,
+dawn_hybrid_journal.csv,РАССВЕТ ГИБРИД,COFFEE,2026-11-05,2026-11-11,7,1,1,0,legacy_dawn,-41.96,
+dusk_journal.csv,Закат,COCOA,2026-11-05,2026-11-10,99,0,0,3,reconstructed;shadow,,
+dusk_journal.csv,Закат,COFFEE,2026-11-05,2026-11-10,99,0,0,3,reconstructed;shadow,,
+dusk_morning_journal.csv,Тишина,COCOA,2026-11-05,2026-11-11,386,2,0,4,reconstructed;shadow,-23.96,-0.5785
+dusk_morning_journal.csv,Тишина,COFFEE,2026-11-05,2026-11-11,375,1,0,4,reconstructed;shadow,5.31,0.2215
+dusk_morning_journal.csv,Тишина,ORANGE,2026-11-05,2026-11-11,592,0,0,200,reconstructed;shadow,,
+noon_journal.csv,Полдень,COCOA,2026-11-05,2026-11-10,4,4,0,0,shadow,186.90000000000003,4.3566
+ambush_journal.csv,Засада,COCOA,2026-11-05,2026-11-10,486,182,0,162,reconstructed;shadow,,
+ambush_dawn_journal.csv,Засада на рассвете,COCOA,2026-11-05,2026-11-10,486,188,0,162,reconstructed;shadow,,
+ambush_scale_journal.csv,Засада по шкале,COCOA,2026-11-05,2026-11-10,486,177,0,177,reconstructed;shadow,,
+ambush_scale_late_journal.csv,Засада по шкале 11:45,COCOA,2026-11-05,2026-11-10,486,160,0,162,reconstructed;shadow,,
+ambush_filter_journal.csv,Засада с фильтром,COCOA,2026-11-05,2026-11-10,185,108,0,1,reconstructed;shadow,,

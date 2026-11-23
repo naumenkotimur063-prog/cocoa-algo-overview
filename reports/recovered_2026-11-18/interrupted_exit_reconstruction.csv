@@ -1,0 +1,3 @@
+key,status,observed_entry_at,observed_entry,planned_deadline,proxy_bar,proxy_exit,reconstructed_net_pct,outage_record_net_pct
+cc_phase60,reconstructed_exit_proxy,2026-11-11T08:46:41.718728+00:00,393.6,2026-11-11T21:29:00,2026-11-11 21:29:00,410.84999999999997,4.296813397296847,5.4015323211308175
+cc_phase30,reconstructed_exit_proxy,2026-11-11T09:16:08.019989+00:00,393.8,2026-11-11T21:29:00,2026-11-11 21:29:00,410.84999999999997,4.243822641751744,5.347980509758489

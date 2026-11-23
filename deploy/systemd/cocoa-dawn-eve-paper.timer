@@ -1,0 +1,15 @@
+[Unit]
+Description=РАССВЕТ С ВЕЧЕРА: бумажный форвард-тест
+
+[Timer]
+OnCalendar=*-*-* 23:57:00
+# Догон пропущенного запуска после перезагрузки сервера.
+Persistent=true
+# По умолчанию systemd размазывает запуск на минуту. Для входа в 11:00
+# это недопустимо: сигнал привязан к конкретной минуте.
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=cocoa-dawn-eve-paper.service
+
+[Install]
+WantedBy=timers.target

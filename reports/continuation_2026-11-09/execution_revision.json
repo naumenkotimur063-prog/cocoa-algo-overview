@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-09",
+  "price_rule_registry_unchanged": true,
+  "contract_policy": "prior3calendar_days_expiry_buffer2_v1",
+  "contract_policy_details": "Daily public metadata; prior3calendar-day volume only; last trade date strictly beyond2calendar days; switches only before07:00Moscow and while asset has neither positions nor pending pairs. Held position retains symbol. Metadata older36h blocks new entries, never exits.",
+  "news_scope": "N0_USDA_scheduled_only_v1",
+  "news_details": "Limited prospective experiment on scheduled USDA Crop Production, Annual Summary and Citrus Fruits. Official annual ICS, receipt time known_at, age<=36h, daily refresh. New entries blocked ±60min; pending pairs cancelled; existing positions retain their exits. No historical PIT or full-world-news claim. Separate start time prevents retrospective ORB entry on activation day.",
+  "execution_fix": "ORB cannot open a new paper position at or after its23:44Moscow flat deadline (minute1424). No backdating or changes to previously observed events.",
+  "money_analysis": "Daily CBR USD reference improves constant-FX approximation but is not exact MOEX clearing FX. Current broker margin stress is not a historical margin series.",
+  "validation": "59 unit tests passed before publication, including no future-volume selection, expiry/freshness blocks, pinned position quotes, no late ORB entry and PIT news rules."
+}

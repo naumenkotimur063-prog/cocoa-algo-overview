@@ -1,0 +1,16 @@
+[Unit]
+Description=ЗАСАДЫ: восстановление пропущенных циклов по барам
+
+[Timer]
+# после конца сессий в 20:30: все циклы дня уже закрыты
+OnCalendar=*-*-* 20:45:00
+# Догон пропущенного запуска после перезагрузки сервера.
+Persistent=true
+# По умолчанию systemd размазывает запуск на минуту. Для входа в 11:00
+# это недопустимо: сигнал привязан к конкретной минуте.
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=cocoa-ambush-backfill.service
+
+[Install]
+WantedBy=timers.target

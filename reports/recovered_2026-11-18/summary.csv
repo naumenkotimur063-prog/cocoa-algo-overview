@@ -1,0 +1,101 @@
+key,name,asset,scenario,strict_exit,recoverable,limitation,closed,unresolved,stale_proxy_exits,sum_pct,mean_pct,worst_pct,best_pct
+cf_hybrid,Рассвет гибрид,COFFEE,policy_roll,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_hybrid,Рассвет гибрид,COFFEE,policy_roll,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_hybrid,Рассвет гибрид,COFFEE,frozen_contract,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_hybrid,Рассвет гибрид,COFFEE,frozen_contract,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_evening,Рассвет с вечера,COFFEE,policy_roll,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_evening,Рассвет с вечера,COFFEE,policy_roll,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_evening,Рассвет с вечера,COFFEE,frozen_contract,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_evening,Рассвет с вечера,COFFEE,frozen_contract,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cc_early,Рассвет рано до ICE,COCOA,policy_roll,False,True,,2,0,0,1.368347479676912,0.684173739838456,-1.5362583978188908,2.904605877495803
+cc_early,Рассвет рано до ICE,COCOA,policy_roll,True,True,,2,0,0,1.368347479676912,0.684173739838456,-1.5362583978188908,2.904605877495803
+cc_early,Рассвет рано до ICE,COCOA,frozen_contract,False,True,,2,0,0,1.368347479676912,0.684173739838456,-1.5362583978188908,2.904605877495803
+cc_early,Рассвет рано до ICE,COCOA,frozen_contract,True,True,,2,0,0,1.368347479676912,0.684173739838456,-1.5362583978188908,2.904605877495803
+cc_regular,Рассвет до ICE,COCOA,policy_roll,False,True,,4,0,0,1.6294522757974719,0.40736306894936797,-1.606594510545208,2.778615680275716
+cc_regular,Рассвет до ICE,COCOA,policy_roll,True,True,,4,0,0,1.6294522757974719,0.40736306894936797,-1.606594510545208,2.778615680275716
+cc_regular,Рассвет до ICE,COCOA,frozen_contract,False,True,,4,0,0,1.6294522757974719,0.40736306894936797,-1.606594510545208,2.778615680275716
+cc_regular,Рассвет до ICE,COCOA,frozen_contract,True,True,,4,0,0,1.6294522757974719,0.40736306894936797,-1.606594510545208,2.778615680275716
+oj_quiet,Тишина 1.5%,ORANGE,policy_roll,False,True,,0,0,0,,,,
+oj_quiet,Тишина 1.5%,ORANGE,policy_roll,True,True,,0,0,0,,,,
+oj_quiet,Тишина 1.5%,ORANGE,frozen_contract,False,True,,0,0,0,,,,
+oj_quiet,Тишина 1.5%,ORANGE,frozen_contract,True,True,,0,0,0,,,,
+oj_orb,ORB ICE 30,ORANGE,policy_roll,False,True,,5,0,0,-0.5088294249564718,-0.10176588499129435,-1.296445365014859,1.004627587128521
+oj_orb,ORB ICE 30,ORANGE,policy_roll,True,True,,5,0,0,-0.5088294249564718,-0.10176588499129435,-1.296445365014859,1.004627587128521
+oj_orb,ORB ICE 30,ORANGE,frozen_contract,False,True,,5,0,0,-0.5088294249564718,-0.10176588499129435,-1.296445365014859,1.004627587128521
+oj_orb,ORB ICE 30,ORANGE,frozen_contract,True,True,,5,0,0,-0.5088294249564718,-0.10176588499129435,-1.296445365014859,1.004627587128521
+cf_night,Призма ночи,COFFEE,policy_roll,False,True,,1,0,0,-3.999216957303536,-3.999216957303536,-3.999216957303536,-3.999216957303536
+cf_night,Призма ночи,COFFEE,policy_roll,True,True,,1,0,0,-3.999216957303536,-3.999216957303536,-3.999216957303536,-3.999216957303536
+cf_night,Призма ночи,COFFEE,frozen_contract,False,True,,1,0,0,-3.999216957303536,-3.999216957303536,-3.999216957303536,-3.999216957303536
+cf_night,Призма ночи,COFFEE,frozen_contract,True,True,,1,0,0,-3.999216957303536,-3.999216957303536,-3.999216957303536,-3.999216957303536
+cf_morning,Утренний луч,COFFEE,policy_roll,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_morning,Утренний луч,COFFEE,policy_roll,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_morning,Утренний луч,COFFEE,frozen_contract,False,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_morning,Утренний луч,COFFEE,frozen_contract,True,True,,1,0,0,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784,-0.47575125111970784
+cf_vwap,Вечерний маяк,COFFEE,policy_roll,False,True,,2,0,0,0.5370313590849839,0.26851567954249195,-0.47575125111970784,1.0127826102046917
+cf_vwap,Вечерний маяк,COFFEE,policy_roll,True,True,,2,0,0,0.5370313590849839,0.26851567954249195,-0.47575125111970784,1.0127826102046917
+cf_vwap,Вечерний маяк,COFFEE,frozen_contract,False,True,,2,0,0,0.5370313590849839,0.26851567954249195,-0.47575125111970784,1.0127826102046917
+cf_vwap,Вечерний маяк,COFFEE,frozen_contract,True,True,,2,0,0,0.5370313590849839,0.26851567954249195,-0.47575125111970784,1.0127826102046917
+cc_phase60,Восход за час,COCOA,policy_roll,False,True,,4,0,0,6.8699552287615875,1.7174888071903969,-1.6768302506525667,4.416239720457833
+cc_phase60,Восход за час,COCOA,policy_roll,True,True,,4,0,0,6.8699552287615875,1.7174888071903969,-1.6768302506525667,4.416239720457833
+cc_phase60,Восход за час,COCOA,frozen_contract,False,True,,4,0,0,6.8699552287615875,1.7174888071903969,-1.6768302506525667,4.416239720457833
+cc_phase60,Восход за час,COCOA,frozen_contract,True,True,,4,0,0,6.8699552287615875,1.7174888071903969,-1.6768302506525667,4.416239720457833
+cc_phase30,Восход за полчаса,COCOA,policy_roll,False,True,,5,0,0,8.608258710202392,1.7216517420404784,-1.2539059051690762,4.416239720457833
+cc_phase30,Восход за полчаса,COCOA,policy_roll,True,True,,5,0,0,8.608258710202392,1.7216517420404784,-1.2539059051690762,4.416239720457833
+cc_phase30,Восход за полчаса,COCOA,frozen_contract,False,True,,5,0,0,8.608258710202392,1.7216517420404784,-1.2539059051690762,4.416239720457833
+cc_phase30,Восход за полчаса,COCOA,frozen_contract,True,True,,5,0,0,8.608258710202392,1.7216517420404784,-1.2539059051690762,4.416239720457833
+cc_harbor,Тихая гавань,COCOA,policy_roll,False,True,,4,0,0,1.078176181072148,0.269544045268037,-0.940445649326268,1.0667286905923459
+cc_harbor,Тихая гавань,COCOA,policy_roll,True,True,,4,0,0,1.078176181072148,0.269544045268037,-0.940445649326268,1.0667286905923459
+cc_harbor,Тихая гавань,COCOA,frozen_contract,False,True,,4,0,0,1.078176181072148,0.269544045268037,-0.940445649326268,1.0667286905923459
+cc_harbor,Тихая гавань,COCOA,frozen_contract,True,True,,4,0,0,1.078176181072148,0.269544045268037,-0.940445649326268,1.0667286905923459
+oj_hourglass,Песочные часы,ORANGE,policy_roll,False,True,,0,0,0,,,,
+oj_hourglass,Песочные часы,ORANGE,policy_roll,True,True,,0,0,0,,,,
+oj_hourglass,Песочные часы,ORANGE,frozen_contract,False,True,,0,0,0,,,,
+oj_hourglass,Песочные часы,ORANGE,frozen_contract,True,True,,0,0,0,,,,
+oj_sieve,Сито ликвидности,ORANGE,policy_roll,False,False,нет исторических снимков стакана,0,0,0,,,,
+oj_sieve,Сито ликвидности,ORANGE,policy_roll,True,False,нет исторических снимков стакана,0,0,0,,,,
+oj_sieve,Сито ликвидности,ORANGE,frozen_contract,False,False,нет исторических снимков стакана,0,0,0,,,,
+oj_sieve,Сито ликвидности,ORANGE,frozen_contract,True,False,нет исторических снимков стакана,0,0,0,,,,
+oj_pulse,Пульс пробоя,ORANGE,policy_roll,False,True,,1,0,0,1.004627587128521,1.004627587128521,1.004627587128521,1.004627587128521
+oj_pulse,Пульс пробоя,ORANGE,policy_roll,True,True,,1,0,0,1.004627587128521,1.004627587128521,1.004627587128521,1.004627587128521
+oj_pulse,Пульс пробоя,ORANGE,frozen_contract,False,True,,1,0,0,1.004627587128521,1.004627587128521,1.004627587128521,1.004627587128521
+oj_pulse,Пульс пробоя,ORANGE,frozen_contract,True,True,,1,0,0,1.004627587128521,1.004627587128521,1.004627587128521,1.004627587128521
+oj_border,Защитный рубеж,ORANGE,policy_roll,False,True,,5,0,0,-1.12718028692497,-0.225436057384994,-1.4747507801575255,1.004627587128521
+oj_border,Защитный рубеж,ORANGE,policy_roll,True,True,,5,0,0,-1.12718028692497,-0.225436057384994,-1.4747507801575255,1.004627587128521
+oj_border,Защитный рубеж,ORANGE,frozen_contract,False,True,,5,0,0,-1.12718028692497,-0.225436057384994,-1.4747507801575255,1.004627587128521
+oj_border,Защитный рубеж,ORANGE,frozen_contract,True,True,,5,0,0,-1.12718028692497,-0.225436057384994,-1.4747507801575255,1.004627587128521
+oj_sprint,Часовой спринт,ORANGE,policy_roll,False,True,,5,0,0,2.2906680525384484,0.4581336105076897,-0.3547657400914276,1.2645931473127758
+oj_sprint,Часовой спринт,ORANGE,policy_roll,True,True,,5,0,0,2.2906680525384484,0.4581336105076897,-0.3547657400914276,1.2645931473127758
+oj_sprint,Часовой спринт,ORANGE,frozen_contract,False,True,,5,0,0,2.2906680525384484,0.4581336105076897,-0.3547657400914276,1.2645931473127758
+oj_sprint,Часовой спринт,ORANGE,frozen_contract,True,True,,5,0,0,2.2906680525384484,0.4581336105076897,-0.3547657400914276,1.2645931473127758
+oj_news_quiet,Штиль новостей,ORANGE,policy_roll,False,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_quiet,Штиль новостей,ORANGE,policy_roll,True,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_quiet,Штиль новостей,ORANGE,frozen_contract,False,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_quiet,Штиль новостей,ORANGE,frozen_contract,True,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_orb,Новостной фарватер,ORANGE,policy_roll,False,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_orb,Новостной фарватер,ORANGE,policy_roll,True,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_orb,Новостной фарватер,ORANGE,frozen_contract,False,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+oj_news_orb,Новостной фарватер,ORANGE,frozen_contract,True,False,свечной движок не воспроизводит PIT-новостной фильтр; требуется отдельный адаптер и проверка календаря,0,0,0,,,,
+cf_hybrid_mid,Рассвет гибрид — Чистая цена,COFFEE,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_hybrid_mid,Рассвет гибрид — Чистая цена,COFFEE,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_hybrid_mid,Рассвет гибрид — Чистая цена,COFFEE,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_hybrid_mid,Рассвет гибрид — Чистая цена,COFFEE,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_evening_mid,Рассвет с вечера — Чистая цена,COFFEE,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_evening_mid,Рассвет с вечера — Чистая цена,COFFEE,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_evening_mid,Рассвет с вечера — Чистая цена,COFFEE,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cf_evening_mid,Рассвет с вечера — Чистая цена,COFFEE,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_early_mid,Рассвет рано до ICE — Чистая цена,COCOA,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_early_mid,Рассвет рано до ICE — Чистая цена,COCOA,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_early_mid,Рассвет рано до ICE — Чистая цена,COCOA,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_early_mid,Рассвет рано до ICE — Чистая цена,COCOA,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_regular_mid,Рассвет до ICE — Чистая цена,COCOA,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_regular_mid,Рассвет до ICE — Чистая цена,COCOA,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_regular_mid,Рассвет до ICE — Чистая цена,COCOA,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+cc_regular_mid,Рассвет до ICE — Чистая цена,COCOA,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_quiet_mid,Тишина 1.5% — Чистая цена,ORANGE,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_quiet_mid,Тишина 1.5% — Чистая цена,ORANGE,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_quiet_mid,Тишина 1.5% — Чистая цена,ORANGE,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_quiet_mid,Тишина 1.5% — Чистая цена,ORANGE,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_orb_mid,ORB ICE 30 — Чистая цена,ORANGE,policy_roll,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_orb_mid,ORB ICE 30 — Чистая цена,ORANGE,policy_roll,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_orb_mid,ORB ICE 30 — Чистая цена,ORANGE,frozen_contract,False,False,нет исторической bid/ask mid-истории,0,0,0,,,,
+oj_orb_mid,ORB ICE 30 — Чистая цена,ORANGE,frozen_contract,True,False,нет исторической bid/ask mid-истории,0,0,0,,,,

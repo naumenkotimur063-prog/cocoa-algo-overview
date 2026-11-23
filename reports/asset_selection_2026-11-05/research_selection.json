@@ -1,0 +1,42 @@
+{
+  "status": "research_selection_only_not_deployed",
+  "accounts": {
+    "1": [
+      {
+        "strategy": "dawn_hybrid",
+        "asset": "COFFEE"
+      },
+      {
+        "strategy": "dawn_early_ice",
+        "asset": "COCOA"
+      },
+      {
+        "strategy": "quiet",
+        "asset": "ORANGE",
+        "offset_pct": 1.5,
+        "wait_minutes": 60,
+        "depth_ticks_model": 2,
+        "exit": "target_or_before_ICE_open",
+        "readiness": "new_parameters_require_observation_and_integration"
+      }
+    ],
+    "2": [
+      {
+        "strategy": "dawn_eve",
+        "asset": "COFFEE"
+      },
+      {
+        "strategy": "dawn_ice",
+        "asset": "COCOA"
+      },
+      {
+        "strategy": "orb_ice",
+        "asset": "ORANGE",
+        "range_minutes": 30,
+        "exit_msk": "23:44",
+        "stop": false,
+        "readiness": "new_transfer_requires_observation_and_integration"
+      }
+    ]
+  }
+}

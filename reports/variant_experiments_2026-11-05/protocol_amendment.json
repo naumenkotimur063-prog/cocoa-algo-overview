@@ -1,0 +1,11 @@
+{
+  "documented_on": "2026-11-09",
+  "rules_changed": false,
+  "reason": "Implementation and reporting corrections; registry hash unchanged.",
+  "historical_exit_handling": "The main last-price candle proxy retains missing-close trades using a clearly flagged stale last. Strict fresh-trade exits are a separate sensitivity with unresolved counts and -3/-10/-30 percent missing-trade scenarios. No silent complete-case exclusion for headline comparisons.",
+  "data_quality": "One invalid COCOA archive OHLC bar excluded in a derived dataset and logged; originals retained. Fourteen failed contract-day downloads retried successfully before final calculations.",
+  "performance_only": "Synthetic paths use numpy Day objects in the same replay engine rather than rebuilding DataFrames for each path. No threshold selection or parameter tuning.",
+  "multiple_testing": "Both source/block Holm and conservative Holm across all paired tests are shown. Unknown prior searches remain outside these corrections.",
+  "forward_update": "On 9 November added persistent observed mid bars so the quote variants can warm up automatically. No backdated mid history, no recomputation of past forward entries. Existing open paper positions retained. Mid volume means snapshot count; RVOL uses actual trade-volume bars only.",
+  "limitations": "No historical queue or PIT news dataset created or fabricated. Calendar ordinary hours verified, special/holiday coverage incomplete. Static money/GO/FX scenarios do not establish real-account margin adequacy."
+}

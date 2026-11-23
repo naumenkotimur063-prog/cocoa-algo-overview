@@ -1,0 +1,33 @@
+[Unit]
+Description=ЗАСАДА ПО ШКАЛЕ 11:45: теневая сессия 11:45-20:30
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=cocoa
+Group=cocoa
+WorkingDirectory=/opt/cocoa-algo
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONUNBUFFERED=1
+# ProtectSystem=strict делает каталог только для чтения, а Python иначе
+# попытается писать туда __pycache__ и упадёт.
+Environment=PYTHONDONTWRITEBYTECODE=1
+# Живой режим ЗАСАДЫ намеренно НЕ разрешён ни в одном юните: заявки с сервера
+# по расписанию уходить не должны. Включается только вручную.
+Environment=AMBUSH_ARMED=
+ExecStart=/opt/cocoa-algo/.venv/bin/python scripts/ambush_live.py session --scale-late
+# Сессия сама завершается в 20:30 с кодом 0. Перезапуск только при сбое;
+# обрыв наблюдения при этом отследит GAP_LIMIT_SEC в самом скрипте.
+Restart=on-failure
+RestartSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+# ProtectHome намеренно НЕ включаем: библиотека может захотеть
+# домашний каталог, а тихий сбой в 11:00 стоит дороже, чем этот уровень
+# изоляции. Остальное ужесточение в силе.
+ProtectSystem=strict
+ReadWritePaths=/opt/cocoa-algo/data
+
+[Install]
+WantedBy=multi-user.target

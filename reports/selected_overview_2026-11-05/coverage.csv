@@ -1,0 +1,7 @@
+model,asset,historical,observed_forward,pnl_bootstrap,price_replay_10_regimes,null_test,limit_depth_grid,new_rules_certified
+Рассвет гибрид,Кофе,True,True,True,True,True,False,False
+Рассвет рано до ICE,Какао,True,True,True,True,True,False,False
+Тишина 1.5%,Сок,True,False,True,True,True,True,False
+Рассвет с вечера,Кофе,True,True,True,True,True,False,False
+Рассвет до ICE,Какао,True,True,True,True,True,False,False
+ORB ICE 30 минут,Сок,True,False,False,True,True,False,False

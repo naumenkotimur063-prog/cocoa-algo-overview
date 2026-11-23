@@ -1,0 +1,56 @@
+{
+  "seed": 20261105,
+  "pnl_paths": 5000,
+  "price_paths": 100,
+  "horizon": 365,
+  "warmup": 70,
+  "scenarios": {
+    "block5": {
+      "block": 5,
+      "vol": 1.0
+    },
+    "block20": {
+      "block": 20,
+      "vol": 1.0
+    },
+    "low_vol": {
+      "block": 5,
+      "vol": 0.6
+    },
+    "high_vol": {
+      "block": 5,
+      "vol": 1.8
+    },
+    "trend_up": {
+      "block": 10,
+      "vol": 1.0,
+      "trend": 0.0015
+    },
+    "trend_down": {
+      "block": 10,
+      "vol": 1.0,
+      "trend": -0.0015
+    },
+    "jump_stress": {
+      "block": 10,
+      "vol": 1.4,
+      "jump": true
+    },
+    "execution_stress": {
+      "block": 5,
+      "vol": 1.0,
+      "depth": 5,
+      "extra": 0.1
+    },
+    "no_edge_signs": {
+      "block": 5,
+      "vol": 1.0,
+      "noedge": true
+    },
+    "switching_vol": {
+      "block": 5,
+      "vol": 1.0,
+      "switching": true
+    }
+  }
+}

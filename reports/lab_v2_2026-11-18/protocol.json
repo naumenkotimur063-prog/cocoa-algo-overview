@@ -1,0 +1,129 @@
+{
+  "frozen_at": "2026-11-18T11:21:11.398962+00:00",
+  "hash": "50869548346c67436ff5ab6f7a6559e6efadfa85a14e1f9db055074e0195f5f8",
+  "parameters": {
+    "window": 60,
+    "min_history": 20,
+    "z_threshold": 1.0,
+    "mad_factor": 1.4826,
+    "entry": 660,
+    "confirmation": 5,
+    "efficiency": 0.35,
+    "vol_quantile": 0.9,
+    "orb_minutes": 30,
+    "orb_hold": 60,
+    "signal_max_age_minutes": 5,
+    "entry_max_delay_minutes": 5
+  },
+  "models": [
+    {
+      "key": "coffee_median",
+      "name": "Медианный якорь",
+      "asset": "COFFEE",
+      "family": "median"
+    },
+    {
+      "key": "coffee_confirm",
+      "name": "Обратный шаг",
+      "asset": "COFFEE",
+      "family": "confirm"
+    },
+    {
+      "key": "coffee_volguard",
+      "name": "Барометр",
+      "asset": "COFFEE",
+      "family": "volguard"
+    },
+    {
+      "key": "coffee_trend",
+      "name": "Утренний поток",
+      "asset": "COFFEE",
+      "family": "trend"
+    },
+    {
+      "key": "coffee_closebreak",
+      "name": "Подтверждённый импульс",
+      "asset": "COFFEE",
+      "family": "closebreak"
+    },
+    {
+      "key": "cocoa_median",
+      "name": "Медианный якорь",
+      "asset": "COCOA",
+      "family": "median"
+    },
+    {
+      "key": "cocoa_confirm",
+      "name": "Обратный шаг",
+      "asset": "COCOA",
+      "family": "confirm"
+    },
+    {
+      "key": "cocoa_volguard",
+      "name": "Барометр",
+      "asset": "COCOA",
+      "family": "volguard"
+    },
+    {
+      "key": "cocoa_trend",
+      "name": "Утренний поток",
+      "asset": "COCOA",
+      "family": "trend"
+    },
+    {
+      "key": "cocoa_closebreak",
+      "name": "Подтверждённый импульс",
+      "asset": "COCOA",
+      "family": "closebreak"
+    },
+    {
+      "key": "orange_median",
+      "name": "Медианный якорь",
+      "asset": "ORANGE",
+      "family": "median"
+    },
+    {
+      "key": "orange_confirm",
+      "name": "Обратный шаг",
+      "asset": "ORANGE",
+      "family": "confirm"
+    },
+    {
+      "key": "orange_volguard",
+      "name": "Барометр",
+      "asset": "ORANGE",
+      "family": "volguard"
+    },
+    {
+      "key": "orange_trend",
+      "name": "Утренний поток",
+      "asset": "ORANGE",
+      "family": "trend"
+    },
+    {
+      "key": "orange_closebreak",
+      "name": "Подтверждённый импульс",
+      "asset": "ORANGE",
+      "family": "closebreak"
+    }
+  ],
+  "seed": 18112026,
+  "bootstrap_paths": 2000,
+  "blocks": [
+    5,
+    20
+  ],
+  "splits": [
+    "all",
+    "pre2026",
+    "2026H1",
+    "2026H2",
+    "recent_2026-09-21_to_2026-11-17"
+  ],
+  "warning": "All historical periods have been inspected/reused in previous research. None is untouched OOS. No live deployment.",
+  "benchmarks": {
+    "COFFEE": "cf_hybrid",
+    "COCOA": "cc_early",
+    "ORANGE": "oj_orb"
+  }
+}

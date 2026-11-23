@@ -1,0 +1,21 @@
+model_id,model,account,selected_asset,strategy,asset,source,block,p_raw,sample_days,sample_trades,p_holm_selected_family,key,p_holm_new_search
+A1_coffee,Рассвет гибрид,1,COFFEE,РАССВЕТ ГИБРИД,COFFEE,history,5,0.0001999600079984,455.0,131.0,0.002999400119976,,
+A1_coffee,Рассвет гибрид,1,COFFEE,РАССВЕТ ГИБРИД,COFFEE,history,20,0.0001999600079984,455.0,131.0,0.002999400119976,,
+A1_coffee,Рассвет гибрид,1,COFFEE,РАССВЕТ ГИБРИД,COFFEE,observed_forward,5,0.2773445310937812,45.0,10.0,1.0,,
+A1_coffee,Рассвет гибрид,1,COFFEE,РАССВЕТ ГИБРИД,COFFEE,observed_forward,20,0.1981603679264147,45.0,10.0,0.8146370725854829,,
+A1_cocoa,Рассвет рано до ICE,1,COCOA,РАССВЕТ РАНО ДО ICE,COCOA,history,5,0.007998400319936,696.0,215.0,0.0639872025594881,,
+A1_cocoa,Рассвет рано до ICE,1,COCOA,РАССВЕТ РАНО ДО ICE,COCOA,history,20,0.0065986802639472,696.0,215.0,0.0405918816236752,,
+A1_cocoa,Рассвет рано до ICE,1,COCOA,РАССВЕТ РАНО ДО ICE,COCOA,observed_forward,5,0.1575684863027394,45.0,16.0,1.0,,
+A1_cocoa,Рассвет рано до ICE,1,COCOA,РАССВЕТ РАНО ДО ICE,COCOA,observed_forward,20,0.1163767246550689,45.0,16.0,0.8146370725854829,,
+A1_orange,Тишина 1.5%,1,ORANGE,,,,5,0.0001999600079984,,,,quiet_off1.5,0.0211957608478304
+A1_orange,Тишина 1.5%,1,ORANGE,,,,20,0.0001999600079984,,,,quiet_off1.5,0.0211957608478304
+A2_coffee,Рассвет с вечера,2,COFFEE,РАССВЕТ С ВЕЧЕРА,COFFEE,history,5,0.0017996400719856,455.0,144.0,0.017996400719856,,
+A2_coffee,Рассвет с вечера,2,COFFEE,РАССВЕТ С ВЕЧЕРА,COFFEE,history,20,0.000999800039992,455.0,144.0,0.012997400519896,,
+A2_coffee,Рассвет с вечера,2,COFFEE,РАССВЕТ С ВЕЧЕРА,COFFEE,observed_forward,5,0.2405518896220755,45.0,17.0,1.0,,
+A2_coffee,Рассвет с вечера,2,COFFEE,РАССВЕТ С ВЕЧЕРА,COFFEE,observed_forward,20,0.1835632873425315,45.0,17.0,0.8146370725854829,,
+A2_cocoa,Рассвет до ICE,2,COCOA,РАССВЕТ ДО ICE,COCOA,history,5,0.0085982803439312,696.0,218.0,0.0639872025594881,,
+A2_cocoa,Рассвет до ICE,2,COCOA,РАССВЕТ ДО ICE,COCOA,history,20,0.0027994401119776,696.0,218.0,0.0251949610077984,,
+A2_cocoa,Рассвет до ICE,2,COCOA,РАССВЕТ ДО ICE,COCOA,observed_forward,5,0.4397120575884823,45.0,15.0,1.0,,
+A2_cocoa,Рассвет до ICE,2,COCOA,РАССВЕТ ДО ICE,COCOA,observed_forward,20,0.375124975004999,45.0,15.0,0.8146370725854829,,
+A2_orange,ORB ICE 30 минут,2,ORANGE,,,,5,0.0017996400719856,,,,orb_strict_30_False,0.1871625674865027
+A2_orange,ORB ICE 30 минут,2,ORANGE,,,,20,0.0007998400319936,,,,orb_strict_30_False,0.0831833633273345

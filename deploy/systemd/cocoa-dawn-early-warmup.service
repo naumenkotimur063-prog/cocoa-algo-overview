@@ -1,0 +1,27 @@
+[Unit]
+Description=РАССВЕТ РАНО: прогрев кэша
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=cocoa
+Group=cocoa
+WorkingDirectory=/opt/cocoa-algo
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=AMBUSH_ARMED=
+# Первый за день расчёт докачивает сегодняшние бары и занимает до двух минут:
+# в логе 09.09 вход стартовал в 11:00:00, а котировку снял в 11:01:57. То есть
+# "замер 11:00" был замером 11:02. Команда signal считает тот же сигнал, но
+# ничего не пишет в журнал - к 11:00 кэш уже тёплый, и вход отрабатывает
+# за три секунды.
+ExecStart=/opt/cocoa-algo/.venv/bin/python scripts/dawn_paper.py signal --early
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/cocoa-algo/data
+
+[Install]
+WantedBy=multi-user.target
